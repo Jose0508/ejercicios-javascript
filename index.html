@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios de JavaScript</title>
+</head>
+
+<body>
+
+    <h1>Ejercicios Lineales de JavaScript</h1>
+
+    <p>Seleccione el ejercicio que desea ejecutar:</p>
+
+    <button onclick="ejecutarEjercicio(1)">ejerciciio 1</button>
+    <button onclick="ejecutarEjercicio(2)">Ejercicio 2</button>
+    <button onclick="ejecutarEjercicio(3)">Ejercicio 3</button>
+    <button onclick="ejecutarEjercicio(4)">Ejercicio 4</button>
+    <button onclick="ejecutarEjercicio(5)">Ejercicio 5</button>
+    <button onclick="ejecutarEjercicio(6)">Ejercicio 6</button>
+    <button onclick="ejecutarEjercicio(7)">Ejercicio 7</button>
+
+    <script>
+        function ejecutarEjercicio(numero) {
+
+            let archivo = "ejercicio" + numero + ".js";
+
+            let script = document.createElement("script");
+
+            script.src = archivo;
+
+            document.body.appendChild(script);
+        }
+    </script>
+
+</body>
+</html>
